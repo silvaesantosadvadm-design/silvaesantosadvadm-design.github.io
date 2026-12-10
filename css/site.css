@@ -227,6 +227,8 @@ footer .fim a{text-decoration:underline}
   .acoes .bt{width:100%}
   .retratos{height:98vw;max-height:480px}
   .retratos .p2{left:-16%}.retratos .p3{right:-20%}
+  .retratos.quatro .p2{height:62%;left:-5%}.retratos.quatro .p1{height:74%;left:21%}.retratos.quatro .p3{height:64%;right:11%}.retratos.quatro .p4{height:70%;right:-13%}
+  .retratos.quatro{height:92vw;max-height:440px}
   .lp .grade4.q{grid-template-columns:repeat(2,1fr);gap:14px}
   .faixa .c{grid-template-columns:1fr}
   .faixa .c>div,.faixa .c>div:nth-child(-n+2){border-top:1px solid var(--linha);padding:20px 0}
