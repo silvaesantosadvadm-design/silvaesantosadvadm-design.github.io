@@ -68,6 +68,15 @@ header .bt{padding:11px 18px;font-size:.9rem}
 .trio img.meio{width:50%;z-index:2}
 .como{overflow:hidden}
 
+.retratos.quatro .p2{height:68%;left:-19%}
+.retratos.quatro .p1{height:86%;left:16%;transform:none}
+.retratos.quatro .p3{height:76%;left:auto;right:10%}
+.retratos.quatro .p4{height:83%;right:-13%;z-index:1}
+.retratos.quatro .marca{top:8%;width:44%}
+.trio.quatro img{width:36%;margin:0 -5.5%}
+.trio.quatro img.meio{width:39%}
+.lp .grade4.q{grid-template-columns:repeat(4,1fr);gap:26px}
+
 /* faixa */
 .faixa{padding:0;background:var(--noite);border-bottom:1px solid var(--linha)}
 .faixa .c{display:grid;grid-template-columns:repeat(4,1fr)}
@@ -218,12 +227,12 @@ footer .fim a{text-decoration:underline}
   .acoes .bt{width:100%}
   .retratos{height:98vw;max-height:480px}
   .retratos .p2{left:-16%}.retratos .p3{right:-20%}
+  .lp .grade4.q{grid-template-columns:repeat(2,1fr);gap:14px}
   .faixa .c{grid-template-columns:1fr}
   .faixa .c>div,.faixa .c>div:nth-child(-n+2){border-top:1px solid var(--linha);padding:20px 0}
   .faixa .c>div:first-child{border-top:0}
   .grade,.sit{grid-template-columns:1fr}
-  .grade4,.grade4.tres,.lp .grade4{grid-template-columns:repeat(3,1fr);gap:10px}
-  .socio .dados{padding-top:12px}.socio h3{font-size:.74rem}.socio ul{font-size:.74rem}
+  .grade4{grid-template-columns:repeat(2,1fr);gap:14px}
   .socio h3{font-size:.9rem}.socio ul{font-size:.84rem}
   .par{gap:12px}.par figure{padding:5px}.par figure:nth-child(2){margin-top:32px}
   footer .cols{grid-template-columns:1fr;gap:34px}
