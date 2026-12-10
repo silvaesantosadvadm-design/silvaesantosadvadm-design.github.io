@@ -246,3 +246,21 @@ footer .fim a{text-decoration:underline}
   .cta .bt{width:100%}
 }
 .lp h1{font-size:clamp(2.2rem,4vw,3.5rem)}
+/* paginas de area, links de contexto e bloco de seguranca (10/12/2026) */
+.retratos.um .p1{height:90%}
+.passos.tres .num{font-size:2.4rem;color:var(--ouro)}
+.area .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:.84rem;font-weight:700}
+.area .links a,.sit .eu{color:var(--ouro2);border-bottom:1px solid rgba(230,201,142,.35);padding-bottom:1px}
+.area .links a.z,.socio .falar{color:#6FD79A;border-bottom:1px solid rgba(111,215,154,.4);padding-bottom:1px}
+.socio .falar{display:inline-block;margin-top:16px;font-size:.86rem;font-weight:700}
+.sit .eu{display:inline-block;margin-top:16px;font-size:.84rem;font-weight:700}
+.faixa.seguro{border-top:1px solid var(--linha)}
+.faixa.seguro b{font-size:1.2rem}
+.outras{font-size:.88rem;line-height:2;margin-bottom:8px}
+.outras b{color:var(--ouro);font-weight:600}
+.outras a{text-decoration:underline}
+@media (min-width:901px){
+  .faixa.seguro .c{grid-template-columns:repeat(3,1fr)}
+  footer .cols{grid-template-columns:1.3fr 1fr 1fr 1fr}
+}
+.hero .micro{max-width:46ch}
