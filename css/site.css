@@ -68,12 +68,10 @@ header .bt{padding:11px 18px;font-size:.9rem}
 .trio img.meio{width:50%;z-index:2}
 .como{overflow:hidden}
 
-.retratos.quatro .p2{height:76%;left:-9%;z-index:3}
-.retratos.quatro .p1{z-index:2}
-.retratos.quatro .p3{z-index:2}
-.retratos.quatro .p1{height:85%;left:23%;transform:none}
-.retratos.quatro .p3{height:70%;left:auto;right:7%}
-.retratos.quatro .p4{height:77%;right:-15%;z-index:1}
+.retratos.quatro .p2{height:72%;left:-8.5%;z-index:1}
+.retratos.quatro .p1{height:80%;left:21%;transform:none;z-index:3}
+.retratos.quatro .p3{height:66%;left:auto;right:12.8%;z-index:2}
+.retratos.quatro .p4{height:73%;right:-12.5%;z-index:1}
 .retratos.quatro .marca{top:8%;width:44%}
 .trio.quatro img{width:36%;margin:0 -5.5%}
 .trio.quatro img.meio{width:39%}
@@ -229,7 +227,7 @@ footer .fim a{text-decoration:underline}
   .acoes .bt{width:100%}
   .retratos{height:98vw;max-height:480px}
   .retratos .p2{left:-16%}.retratos .p3{right:-20%}
-  .retratos.quatro .p2{height:70%;left:-9%}.retratos.quatro .p1{height:78%;left:24%}.retratos.quatro .p3{height:64%;right:7%}.retratos.quatro .p4{height:70%;right:-9%}
+  .retratos.quatro .p2{height:63%;left:-6.5%}.retratos.quatro .p1{height:70%;left:20%}.retratos.quatro .p3{height:58%;right:19.8%}.retratos.quatro .p4{height:64%;right:-3%}
   .retratos.quatro{height:92vw;max-height:440px}
   .lp .grade4.q{grid-template-columns:repeat(2,1fr);gap:14px}
   .faixa .c{grid-template-columns:1fr}
