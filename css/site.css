@@ -132,8 +132,8 @@ header .bt{padding:11px 18px;font-size:.9rem}
 .socio .dados{padding:20px 2px 0}
 .socio h3{font-family:var(--marca);font-weight:500;font-size:1.12rem;letter-spacing:.07em;color:var(--ouro2)}
 .socio ul{list-style:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--linha);font-size:.92rem;color:#DCE1EA}
-.socio li{padding:2px 0}
-.socio li.comum{color:#98A2B5}
+.socio li{padding:8px 0}.socio li+li{border-top:1px solid rgba(201,162,101,.14)}.socio li b{display:block;font-weight:600;color:#F1F3F7}.socio li span{display:block;margin-top:2px;font-size:.84rem;line-height:1.45;color:#A9B2C3}
+.socio li.comum b{color:#DCE1EA}
 
 /* situações */
 .sit{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px}
@@ -235,7 +235,7 @@ footer .fim a{text-decoration:underline}
   .faixa .c>div:first-child{border-top:0}
   .grade,.sit{grid-template-columns:1fr}
   .grade4{grid-template-columns:repeat(2,1fr);gap:14px}
-  .socio h3{font-size:.9rem}.socio ul{font-size:.84rem}
+  .socio h3{font-size:.86rem;letter-spacing:.04em}.socio ul{font-size:.84rem}.socio li span{font-size:.76rem}
   .par{gap:12px}.par figure{padding:5px}.par figure:nth-child(2){margin-top:32px}
   footer .cols{grid-template-columns:1fr;gap:34px}
   .lp .barra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(17,24,41,.96);border-top:1px solid var(--linha)}
