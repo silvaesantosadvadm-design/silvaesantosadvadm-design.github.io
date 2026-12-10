@@ -95,11 +95,11 @@ header .bt{padding:11px 18px;font-size:.9rem}
 .item p{font-size:.97rem;margin-top:6px}
 
 /* áreas */
-.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha);margin-top:56px}
-.area{background:var(--azul);padding:34px 28px 30px;display:flex;flex-direction:column;transition:background .25s}
+.grade{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha);margin-top:56px}
+.area{background:var(--azul);padding:32px 22px 28px;display:flex;flex-direction:column;transition:background .25s}
 .area:hover{background:var(--azul2)}
 .area svg{width:36px;height:36px;fill:none;stroke:var(--ouro);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;margin-bottom:22px}
-.area h3{font-family:var(--titulo);font-size:1.6rem;font-weight:600;margin-bottom:10px}
+.area h3{font-family:var(--titulo);font-size:1.5rem;font-weight:600;margin-bottom:10px}
 .area p{font-size:.93rem;color:#B5BDCB}
 .area .resp{margin-top:auto;padding-top:22px;font-size:.78rem;letter-spacing:.04em;color:#98A2B5}
 .area .resp b{color:var(--ouro2);font-weight:600}
@@ -227,7 +227,7 @@ footer .fim a{text-decoration:underline}
   .acoes .bt{width:100%}
   .retratos{height:98vw;max-height:480px}
   .retratos .p2{left:-16%}.retratos .p3{right:-20%}
-  .retratos.quatro .p2{height:62%;left:-5%}.retratos.quatro .p1{height:74%;left:21%}.retratos.quatro .p3{height:64%;right:11%}.retratos.quatro .p4{height:70%;right:-13%}
+  .retratos.quatro .p2{height:62%;left:1%}.retratos.quatro .p1{height:74%;left:25%}.retratos.quatro .p3{height:64%;right:9%}.retratos.quatro .p4{height:70%;right:-7%}
   .retratos.quatro{height:92vw;max-height:440px}
   .lp .grade4.q{grid-template-columns:repeat(2,1fr);gap:14px}
   .faixa .c{grid-template-columns:1fr}
