@@ -1,8 +1,8 @@
 /* Silva & Santos — paleta tirada da logo: azul-marinho e dourado */
 :root{
   --azul:#18223A; --azul2:#1F2B47; --noite:#111829; --linha:rgba(201,162,101,.28);
-  --ouro:#C9A265; --ouro2:#E6C98E; --ouro3:#A7845C;
-  --papel:#F6F2EA; --tinta:#18223A; --texto:#C7CEDB; --zap:#1F9D55;
+  --ouro:#C9A265; --ouro2:#E6C98E; --ouro3:#A7845C; --ouro4:#85653F;
+  --papel:#F6F2EA; --tinta:#18223A; --texto:#C7CEDB; --zap:#177F45;
   --titulo:"Cormorant Garamond",Georgia,serif; --marca:"Cinzel",Georgia,serif; --corpo:"Manrope",system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -25,14 +25,14 @@ h3{font-family:var(--corpo);font-weight:700;color:#fff;font-size:1.08rem;line-he
 .clara{background:var(--papel);color:#3E4658}
 .clara h2,.clara h3{color:var(--tinta)}
 .clara h2 i{color:var(--ouro3)}
-.clara .pre{color:var(--ouro3)}.clara .pre::before{background:var(--ouro3)}
+.clara .pre{color:var(--ouro4)}.clara .pre::before{background:var(--ouro3)}
 .clara .sub{color:#4A5266}
 
 /* botões */
 .bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:4px;font-weight:700;font-size:.98rem;letter-spacing:.01em;transition:transform .2s,background .2s,color .2s,border-color .2s;cursor:pointer;border:1px solid transparent}
 .bt svg{width:20px;height:20px;flex:none}
 .bt:hover{transform:translateY(-2px)}
-.bt.zap{background:var(--zap);color:#fff}.bt.zap:hover{background:#198548}
+.bt.zap{background:var(--zap);color:#fff}.bt.zap:hover{background:#126637}
 .bt.ouro{background:linear-gradient(135deg,var(--ouro2),var(--ouro) 55%,var(--ouro3));color:var(--noite)}
 .bt.linha{border-color:var(--linha);color:var(--ouro2)}.bt.linha:hover{border-color:var(--ouro)}
 
@@ -157,8 +157,8 @@ details p{padding:0 44px 24px 0;font-size:.98rem}
 .compromissos{list-style:none;margin:30px 0 32px;border-left:2px solid var(--ouro3);padding-left:20px}
 .compromissos li{font-size:.95rem;padding:7px 0;color:#4A5266}
 .compromissos b{color:var(--tinta)}
-details p a{color:var(--ouro3);text-decoration:underline}
-details[open] summary{color:var(--ouro3)}
+details p a{color:var(--ouro4);text-decoration:underline}
+details[open] summary{color:var(--ouro4)}
 
 /* fechamento */
 .final{text-align:center;background:radial-gradient(700px 420px at 50% 0%,#2A3A5E,rgba(42,58,94,0) 70%),var(--noite);border-top:1px solid var(--linha)}
@@ -173,7 +173,7 @@ footer{background:#0D1322;padding:64px 0 30px;font-size:.9rem;color:#98A2B5;bord
 footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px}
 footer .logo-rodape{width:200px}
 footer h4{font-family:var(--marca);font-weight:500;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ouro);margin-bottom:16px}
-footer ul{list-style:none}footer li{padding:4px 0}
+footer ul{list-style:none}footer li{padding:2px 0}footer li a,footer .fim a{display:inline-block;min-height:24px;line-height:24px}
 footer a:hover{color:var(--ouro2)}
 footer .fim{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:48px;padding-top:22px;border-top:1px solid rgba(201,162,101,.16);font-size:.8rem}
 .pend{border-bottom:1px dashed var(--ouro3);color:var(--ouro3)}
@@ -188,8 +188,8 @@ footer .fim{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;m
 footer .fim a{text-decoration:underline}
 .barra{display:none}
 
-.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.rev.on{opacity:1;transform:none}
+@media (scripting:enabled){.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rev.on{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 /* landing */
@@ -223,7 +223,7 @@ footer .fim a{text-decoration:underline}
   section{padding:72px 0}
   header .c{height:68px;gap:12px}
   .logo{gap:10px}.logo img{height:44px}.logo b{font-size:.92rem}.logo small{font-size:.48rem;letter-spacing:.2em}
-  header .bt span{display:none}header .bt{padding:11px 13px}
+  header .bt span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}header .bt{padding:11px 13px}
   .acoes .bt{width:100%}
   .retratos{height:98vw;max-height:480px}
   .retratos .p2{left:-16%}.retratos .p3{right:-20%}
