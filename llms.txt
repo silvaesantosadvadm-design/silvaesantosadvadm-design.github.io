@@ -19,6 +19,19 @@
 - [Trânsito](https://silvaesantosjuridico.com.br/transito/)
 - [Consumidor](https://silvaesantosjuridico.com.br/consumidor/)
 
+## Guias por problema
+- [BPC/LOAS negado](https://silvaesantosjuridico.com.br/previdenciario/bpc-loas-negado/): Renda, CadÚnico ou deficiência não reconhecida. Veja o que a lei permite rever e como agir no prazo.
+- [Auxílio-doença negado ou cortado](https://silvaesantosjuridico.com.br/previdenciario/auxilio-doenca-negado/): Perícia contrária ou alta programada. Entenda a prorrogação, o recurso e a prova médica que importa.
+- [Aposentadoria negada](https://silvaesantosjuridico.com.br/previdenciario/aposentadoria-negada/): Tempo que o INSS não contou, período rural ou especial. Veja como conferir e comprovar.
+- [Rescisão indireta](https://silvaesantosjuridico.com.br/trabalhista/rescisao-indireta/): Salário atrasado, FGTS sem depósito ou assédio. Saiba quando dá para sair sem perder direitos.
+- [Verbas rescisórias não pagas](https://silvaesantosjuridico.com.br/trabalhista/verbas-rescisorias-nao-pagas/): A empresa tem dez dias para pagar o acerto. Veja a multa pelo atraso e como cobrar.
+- [Horas extras não pagas](https://silvaesantosjuridico.com.br/trabalhista/horas-extras-nao-pagas/): Adicional de 50%, banco de horas e ponto. Entenda como provar a jornada real.
+- [Pensão alimentícia atrasada](https://silvaesantosjuridico.com.br/familia/pensao-alimenticia-atrasada/): Prisão, penhora ou desconto em folha. Veja qual cobrança cabe e quais documentos reunir.
+- [Suspensão da CNH](https://silvaesantosjuridico.com.br/transito/suspensao-da-cnh/): Limites de pontos, prazos de defesa e recursos. Saiba o que fazer ao receber a notificação.
+
+## Ferramentas
+- [Calculadora de rescisão trabalhista](https://silvaesantosjuridico.com.br/trabalhista/calculadora-rescisao/): estimativa bruta de saldo de salário, aviso prévio, 13º, férias e multa do FGTS, calculada no navegador, sem envio de dados.
+
 ## Sobre
 - [Por que a Silva & Santos existe](https://silvaesantosjuridico.com.br/sobre/): história e compromissos do escritório
 

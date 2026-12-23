@@ -287,3 +287,54 @@ footer .fim a{text-decoration:underline}
 .posts .post h2{font-size:1.5rem;margin:8px 0 8px;max-width:none}.posts .post p{margin:0 0 10px}
 .posts .post .ler{font-weight:700;color:#A07A45}
 body.lp header nav{display:flex;gap:22px}@media(max-width:820px){body.lp header nav{display:none}}
+
+/* 23/12/2026: páginas de problema, bloco "Problemas que mais atendemos" e calculadora de rescisão */
+.hero.curto .txt{padding:60px 0 76px;max-width:860px}
+.hero.curto h1{max-width:22ch}
+.hero.curto .sub{max-width:62ch;font-size:1.14rem;color:#DCE1EA}
+.hero.curto .micro{max-width:62ch}
+.trilha{font-size:.84rem;color:#9CA6B8;margin-bottom:26px}
+.trilha a{text-decoration:underline}
+.trilha a:hover{color:var(--ouro2)}
+.problemas{padding-top:0}
+.sit.uma{grid-template-columns:minmax(0,560px)}
+.texto p{max-width:66ch;margin-top:16px}
+.texto p:first-child{margin-top:0}
+.texto a,.passo p a,.checks a{text-decoration:underline}
+.checks.esc li{border-color:var(--linha)}
+.checks.esc li::before{border-color:var(--ouro)}
+.checks.esc b{color:#fff}
+.calcsec h2{max-width:24ch}
+.calc{background:#fff;border:1px solid rgba(24,34,58,.16);border-radius:4px;padding:36px 34px;margin-top:40px;max-width:900px}
+.calc .campos{display:grid;grid-template-columns:1fr 1fr;gap:22px 24px}
+.calc .campo{min-width:0}
+.calc label{display:block;font-weight:700;color:var(--tinta);font-size:.95rem;margin-bottom:7px}
+.calc input,.calc select{display:block;width:100%;min-width:0;font:inherit;font-size:1rem;color:var(--tinta);background:#fff;border:1px solid rgba(24,34,58,.4);border-radius:4px;padding:12px 14px;min-height:50px}
+.calc input:focus-visible,.calc select:focus-visible,.calc button:focus-visible{outline:3px solid var(--ouro3);outline-offset:2px}
+.calc [aria-invalid="true"]{border-color:#A3261B;border-width:2px}
+.calc .dica{font-size:.84rem;color:#5A6275;margin-top:6px;line-height:1.45}
+.calc .erro{font-size:.88rem;color:#A3261B;font-weight:700;margin-top:6px;line-height:1.4}
+.calc .erro:empty{display:none}
+.calc button.bt{margin-top:28px;width:100%;font-family:inherit}
+.resultado{margin-top:34px;padding-top:30px;border-top:2px solid var(--ouro3)}
+.resultado[hidden]{display:none}
+.resultado h3{font-family:var(--titulo);font-size:1.7rem;font-weight:600;margin-bottom:14px}
+.resultado table{width:100%;border-collapse:collapse;font-size:.97rem}
+.resultado th,.resultado td{padding:13px 4px;border-top:1px solid rgba(24,34,58,.14);text-align:left;vertical-align:top;font-weight:400}
+.resultado thead th{border-top:0;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#5A6275;font-weight:700}
+.resultado tbody th{font-weight:700;color:var(--tinta)}
+.resultado tbody th small{display:block;font-weight:400;font-size:.85rem;color:#5A6275;margin-top:2px}
+.resultado .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding-left:14px}
+.resultado tfoot th,.resultado tfoot td{font-weight:800;color:var(--tinta);font-size:1.12rem;border-top:2px solid var(--ouro3)}
+.resultado .alerta{border-left:3px solid var(--ouro3);background:rgba(201,162,101,.14);padding:14px 16px;margin-top:20px;font-size:.94rem;color:var(--tinta);font-weight:600}
+.resultado .notas{list-style:none;margin-top:18px;font-size:.93rem}
+.resultado .notas li{padding:9px 0;border-top:1px solid rgba(24,34,58,.1)}
+.resultado .notas b{color:var(--tinta)}
+.resultado .bt{margin-top:24px;width:100%}
+@media (max-width:640px){
+  .hero.curto .txt{padding:40px 0 52px}
+  .calc{padding:24px 18px;margin-top:30px}
+  .calc .campos{grid-template-columns:1fr;gap:18px}
+  .resultado th,.resultado td{padding:12px 2px}
+}
+.duvidas .lado .sub+.bt{margin-top:30px}
