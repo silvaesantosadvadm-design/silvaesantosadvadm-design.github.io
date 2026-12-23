@@ -12,10 +12,11 @@
 <meta property="og:image" content="https://silvaesantosjuridico.com.br/img/compartilhar.jpg?v=12101729">
 <meta property="og:url" content="https://silvaesantosjuridico.com.br/consumidor/">
 <link rel="canonical" href="https://silvaesantosjuridico.com.br/consumidor/">
-<meta name="robots" content="noindex"><!-- prévia: tirar esta linha quando o site for oficial -->
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
 <meta name="theme-color" content="#111829">
 <link rel="stylesheet" href="../css/fontes.css">
-<link rel="stylesheet" href="../css/site.css?v=12101729">
+<link rel="stylesheet" href="../css/site.css?v=12231200">
 </head>
 <body class="lp">
 
@@ -175,5 +176,6 @@ document.querySelectorAll("[data-zap]").forEach(a => {
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }), {threshold: .12});
 document.querySelectorAll(".rev").forEach(el => io.observe(el));
 </script>
+<script src="../js/extra.js?v=12231200" defer></script>
 </body>
 </html>
