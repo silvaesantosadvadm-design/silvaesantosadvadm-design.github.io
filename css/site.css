@@ -361,10 +361,12 @@ header.enc .c{height:62px}
   @keyframes subir{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
   @keyframes subirP{from{opacity:0;translate:0 44px}to{opacity:1;translate:0 0}}
   @keyframes surge{from{opacity:0}}
+  @keyframes desliza{from{transform:translateY(22px)}to{transform:none}}
   @keyframes flutua{from{translate:0 0;scale:1}to{translate:0 -16px;scale:1.045}}
   @keyframes onda{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(1.75);opacity:0}}
   @keyframes traco{to{stroke-dashoffset:0}}
   .hero .txt>*{animation:subir .65s cubic-bezier(.2,.7,.2,1) both}
+  .hero .txt>h1,.hero .txt>.sub{animation-name:desliza} /* o texto que o Google mede não começa invisível */
   .hero .txt>.pre{animation-delay:0s}
   .hero .txt>h1{animation-delay:.08s}
   .hero .txt>.sub{animation-delay:.2s}
