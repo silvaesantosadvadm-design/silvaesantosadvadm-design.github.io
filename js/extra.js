@@ -45,3 +45,28 @@
   d.querySelector("button").addEventListener("click", function () { try { localStorage.setItem("ss-cookies", "ok"); } catch (e) {} d.remove(); });
   document.body.appendChild(d);
 })();
+
+/* menu no celular: desliza até a seção em 0,35 s (26/12/2026) */
+(function () {
+  if (!window.matchMedia || !matchMedia("(max-width:860px),(pointer:coarse)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || e.defaultPrevented) return;
+    var h = a.getAttribute("href"), el = h.length > 1 && document.getElementById(h.slice(1));
+    if (!el) return;
+    e.preventDefault();
+    var de = window.pageYOffset, t0 = null, sair = false;
+    function parar() { sair = true; }
+    window.addEventListener("touchstart", parar, {once: true, passive: true});
+    function passo(t) {
+      if (sair) return;
+      if (t0 === null) t0 = t;
+      var k = Math.min(1, (t - t0) / 350), p = 1 - Math.pow(1 - k, 3);
+      var ate = el.getBoundingClientRect().top + window.pageYOffset - 84;
+      window.scrollTo({top: de + (ate - de) * p, behavior: "instant"});
+      if (k < 1) requestAnimationFrame(passo); else window.removeEventListener("touchstart", parar);
+    }
+    requestAnimationFrame(passo);
+    if (history.pushState) history.pushState(null, "", h);
+  });
+})();

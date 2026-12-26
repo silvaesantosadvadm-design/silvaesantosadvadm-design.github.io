@@ -27,7 +27,7 @@
 <link rel="preload" href="../../fonts/manrope-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../fonts/cinzel-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../css/fontes.css">
-<link rel="stylesheet" href="../../css/site.css?v=12261300">
+<link rel="stylesheet" href="../../css/site.css?v=12261400">
 <script type="application/ld+json" data-seo="local">{"@context": "https://schema.org", "@graph": [{"@type": "LegalService", "@id": "https://silvaesantosjuridico.com.br/trabalhista/horas-extras-nao-pagas/#servico", "name": "Silva & Santos Advocacia Especializada · Horas extras não pagas", "url": "https://silvaesantosjuridico.com.br/trabalhista/horas-extras-nao-pagas/", "telephone": "+5575999129670", "areaServed": [{"@type": "City", "name": "Feira de Santana"}, {"@type": "State", "name": "Bahia"}, {"@type": "Country", "name": "Brasil"}], "address": {"@type": "PostalAddress", "addressLocality": "Feira de Santana", "addressRegion": "BA", "addressCountry": "BR"}, "knowsAbout": "Direito do Trabalho", "parentOrganization": {"@type": "LegalService", "name": "Silva & Santos Advocacia Especializada", "url": "https://silvaesantosjuridico.com.br/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://silvaesantosjuridico.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Direito do Trabalho", "item": "https://silvaesantosjuridico.com.br/trabalhista/"}, {"@type": "ListItem", "position": 3, "name": "Horas extras não pagas", "item": "https://silvaesantosjuridico.com.br/trabalhista/horas-extras-nao-pagas/"}]}, {"@type": "FAQPage", "@id": "https://silvaesantosjuridico.com.br/trabalhista/horas-extras-nao-pagas/#faq", "mainEntity": [{"@type": "Question", "name": "Ainda trabalho na empresa. Posso cobrar?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. A lei não exige esperar a saída. Lembre que só os últimos cinco anos podem ser cobrados e que o prazo final é de dois anos depois do fim do contrato."}}, {"@type": "Question", "name": "Não tenho cópia do cartão de ponto. Como provo?", "acceptedAnswer": {"@type": "Answer", "text": "Com testemunhas, mensagens, e-mails e outros registros. Além disso, a empresa obrigada a controlar o ponto precisa apresentar os registros no processo."}}, {"@type": "Question", "name": "Hora extra aumenta outras verbas?", "acceptedAnswer": {"@type": "Answer", "text": "Quando são habituais, as horas extras refletem em férias, 13º, descanso semanal remunerado e FGTS."}}, {"@type": "Question", "name": "Tenho cargo de confiança. Perco o direito?", "acceptedAnswer": {"@type": "Answer", "text": "Só se houver poder real de gestão e padrão salarial diferenciado, como prevê a lei. O nome do cargo, sozinho, não tira o direito."}}, {"@type": "Question", "name": "Fui demitido. Como sei quanto tenho a receber no total?", "acceptedAnswer": {"@type": "Answer", "text": "As horas extras se somam às verbas da rescisão. Para ter uma noção do acerto, use a calculadora de rescisão. Depois, mostre a sua jornada para a conta das horas."}}]}]}</script></head>
 <body class="lp">
 
@@ -198,9 +198,9 @@ document.querySelectorAll("[data-zap]").forEach(a => {
   a.href = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent(a.dataset.msg || MSG);
   a.target = "_blank"; a.rel = "noopener";
 });
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }), {threshold: .12});
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }), matchMedia("(max-width:860px),(pointer:coarse)").matches ? {threshold: 0, rootMargin: "0px 0px -4% 0px"} : {threshold: .12});
 document.querySelectorAll(".rev").forEach(el => io.observe(el));
 </script>
-<script src="../../js/extra.js?v=12261300" defer></script>
+<script src="../../js/extra.js?v=12261400" defer></script>
 </body>
 </html>
