@@ -269,7 +269,7 @@ footer .fim a{text-decoration:underline}
 .cookies{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:760px;margin:0 auto;background:#111829;color:#E9E4DA;border:1px solid rgba(240,215,164,.35);border-radius:16px;padding:16px 18px;display:flex;gap:16px;align-items:center;box-shadow:0 14px 40px rgba(0,0,0,.35);font-size:.9rem;line-height:1.45}
 .cookies p{margin:0;flex:1}.cookies a{color:#F0D7A4;text-decoration:underline}
 .cookies button{flex:none;background:#F0D7A4;color:#111829;border:0;border-radius:10px;padding:11px 18px;font:700 .9rem inherit;cursor:pointer}
-@media(max-width:560px){.cookies{flex-direction:column;align-items:stretch;bottom:84px}}
+@media(max-width:560px){.cookies{left:8px;right:8px;bottom:8px;padding:9px 10px 9px 12px;gap:10px;border-radius:12px;font-size:.7rem;line-height:1.35}.cookies button{padding:10px 12px;font-size:.78rem}body:has(.cookies) .flut{bottom:92px}}
 .horario a{text-decoration:underline}
 .artigo .abre{font-size:1.18rem;line-height:1.6}
 .artigo .meta{font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin-bottom:18px}

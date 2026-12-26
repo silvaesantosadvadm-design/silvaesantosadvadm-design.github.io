@@ -33,7 +33,9 @@
   var ZAP = "5575999129670", MSG = "Olá! Vim pelo site do escritório Silva & Santos e quero contar o meu caso.";
   document.querySelectorAll("[data-zap]").forEach(function (a) {
     if (a.href.indexOf("wa.me") > -1) return;
-    a.href = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent(a.dataset.msg || MSG); a.target = "_blank"; a.rel = "noopener";
+    // sem mensagem própria, o texto diz de qual página a pessoa veio (é a medição de origem do contato, sem cookie)
+    var pagina = location.pathname.replace(/index\.html$/, "") === "/" ? "" : document.title.split("|")[0].split(" · ")[0].trim();
+    a.href = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent(a.dataset.msg || (pagina ? MSG + " (Página: " + pagina + ")" : MSG)); a.target = "_blank"; a.rel = "noopener";
   });
   var ok = false; try { ok = localStorage.getItem("ss-cookies") === "ok"; } catch (e) {}
   if (ok) return;
